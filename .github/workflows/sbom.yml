@@ -126,7 +126,7 @@ jobs:
 
       - name: Generate SBOM (SPDX)
         if: steps.assets.outputs.sbom_exists != 'true'
-        uses: anchore/sbom-action@e22c389904149dbc22b58101806040fa8d37a610 # v0
+        uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         env:
           SYFT_SOURCE_NAME: ApplyCue
           SYFT_SOURCE_VERSION: ${{ steps.release.outputs.tag }}
